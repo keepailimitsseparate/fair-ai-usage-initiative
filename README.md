@@ -33,9 +33,10 @@ The petitions retain their separate identities and signatures. Joint publication
 
 ## Press room
 
-This repository provides a central reference for journalists and interested readers. Only material approved for public release is included. Draft research and confidential correspondence are not published here.
+This repository provides a central reference for journalists and interested readers. Only materials authorized by FAUI for public release appear here. The independent FAUI research dossier is presented as a dated editorial draft, not a jointly approved publication. Confidential correspondence remains private.
 
 - [Press materials](press-kit/README.md)
+- [Independent FAUI research dossier v2.0 (PDF, editorial draft dated 13 December 2026)](press-kit/research/FAUI_Journalist_Research_Dossier_v2.0_2026-12-13.pdf)
 - [Public community coordination](https://github.com/openai/codex/issues/58530)
 - Press contact: [keepailimitsseparate@proton.me](mailto:keepailimitsseparate@proton.me)
 
