@@ -33,10 +33,12 @@ The petitions retain their separate identities and signatures. Joint publication
 
 ## Press room
 
-This repository provides a central reference for journalists and interested readers. Only materials authorized by FAUI for public release appear here. The independent FAUI research dossier is presented as a dated editorial draft, not a jointly approved publication. Confidential correspondence remains private.
+**16 December 2026: 354 supporters across 68 countries and territories.** The updated dossier examines subscriber observations, inference economics, financial strategy and alternatives to reducing existing subscription capacity.
+
+This repository provides a central reference for journalists and interested readers. Only materials authorized by FAUI for public release appear here. The independent FAUI research dossier is published under the sole editorial responsibility of FAUI. Confidential correspondence remains private.
 
 - [Press materials](press-kit/README.md)
-- [Independent FAUI research dossier v2.0 (PDF, editorial draft dated 13 December 2026)](press-kit/research/FAUI_Journalist_Research_Dossier_v2.0_2026-12-13.pdf)
+- [Independent FAUI public press dossier v3.1 (PDF, 16 December 2026)](press-kit/research/FAUI_Press_Dossier_V3.1_2026-12-16.pdf)
 - [Public community coordination](https://github.com/openai/codex/issues/58530)
 - Press contact: [keepailimitsseparate@proton.me](mailto:keepailimitsseparate@proton.me)
 
