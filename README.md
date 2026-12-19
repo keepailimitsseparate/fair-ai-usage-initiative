@@ -43,3 +43,7 @@ This repository provides a central reference for journalists and interested read
 - Press contact: [keepailimitsseparate@proton.me](mailto:keepailimitsseparate@proton.me)
 
 **We support unified functionality. We oppose unified usage restrictions.**
+
+## International consumer rights and dispute resolution
+
+Affected subscribers with unresolved complaints can consult OpenAI’s [informal dispute resolution form](https://openai.com/form/informal-dispute/) ([German version](https://openai.com/de-DE/form/informal-dispute/)). Applicable procedures depend on regional contractual terms: [European terms](https://openai.com/policies/eu-terms-of-use/) and [other regional terms](https://openai.com/policies/terms-of-use/). The form is operated by OpenAI, not FAUI. Confidential evidence may be submitted to keepailimitsseparate@proton.me for future consolidated research.
