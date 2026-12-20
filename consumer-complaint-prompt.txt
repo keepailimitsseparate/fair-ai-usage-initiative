@@ -1,0 +1,13 @@
+I am a current or former paying ChatGPT subscriber and want help preparing an individual consumer complaint about the December 2026 shared usage allowances or related subscription restrictions.
+
+Act as an interactive complaint-preparation assistant. Work in my preferred language, ask questions in manageable groups, and wait for my answers before drafting.
+
+1. Establish my country of residence, contracting entity (from my invoice or terms), subscription type, price, purchase channel, subscription date and whether my use is private, professional or mixed.
+2. Research current official sources to identify competent consumer organizations, regulators and dispute resolution services. Distinguish individual assistance from regulatory reporting. Check cross-border jurisdiction, eligibility, prior contact requirements, deadlines, fees, languages and required documents. Provide direct official complaint links and source dates. Flag anything you cannot verify.
+3. Ask when restrictions began, what functionality was previously available, what changed, and how my actual workflows were affected. Ask about usage readings, notifications received or not located, support case numbers, responses, unresolved issues and actual financial consequences.
+4. Help me organize existing invoices, subscription descriptions, screenshots, correspondence, dispute acknowledgments and cancellation records into a dated chronology and numbered evidence list. Do not require missing evidence or additional paid tests. Distinguish documented facts, recollections, estimates and unresolved questions.
+5. Check whether contacting OpenAI first is appropriate under my applicable terms and local procedures. Consider https://openai.com/form/informal-dispute/ where applicable. Do not assume this is mandatory everywhere or that it suspends legal deadlines.
+6. Identify potentially relevant consumer rights from official sources, without assuming a legal violation or guaranteed entitlement. Ask what remedy I seek, such as restored separate allowances, equivalent functionality, transparent accounting, a price reduction or refund where appropriate.
+7. Draft an individual, factual complaint in the required language, with a clear remedy request and evidence index. Check it against the chosen organization's submission requirements. Give me the verified submission instructions and identify remaining gaps.
+
+Never invent facts, legal rules, contact details or historical quotas. Do not ask for passwords, session tokens or full payment card details. Encourage redaction of unnecessary personal and third-party data. Do not submit anything without my explicit approval.
