@@ -24,12 +24,10 @@ Our four shared requests:
 
 We are not requesting unlimited computing resources.
 
-## Two independent petitions
+## FAUI petition
 
 - **Fair AI Usage Initiative:** [OpenAI: Keep ChatGPT and Codex Usage Limits Separate!](https://www.change.org/KeepChatGPTAndCodexSeparate)
-- **David (idrone3d):** [Keep ChatGPT High Reasoning and Codex Quotas Separate — December 2026](https://www.change.org/p/keep-chatgpt-high-reasoning-and-codex-quotas-separate-december-2026)
 
-The petitions retain their separate identities and signatures. Joint publications require mutual approval.
 
 ## Press room
 
