@@ -46,4 +46,12 @@ This repository provides a central reference for journalists and interested read
 
 ## International consumer rights and dispute resolution
 
-Affected subscribers with unresolved complaints can consult OpenAI’s [informal dispute resolution form](https://openai.com/form/informal-dispute/). Applicable procedures depend on regional contractual terms: [OpenAI Terms of Use](https://openai.com/policies/terms-of-use/). The form is operated by OpenAI, not FAUI. Confidential evidence may be submitted to keepailimitsseparate@proton.me for future consolidated research.
+Affected subscribers with unresolved complaints can consult OpenAI’s [informal dispute resolution form](https://openai.com/form/informal-dispute/). Applicable procedures depend on regional contractual terms: [OpenAI Terms of Use](https://openai.com/policies/terms-of-use/). The form is operated by OpenAI, not FAUI.
+
+### Voluntary submission of anonymized evidence
+
+**Participation is entirely voluntary.** FAUI welcomes only anonymized user experiences and supporting evidence, voluntarily submitted to keepailimitsseparate@proton.me for consolidated research and possible consumer protection action. No submission is required to support the initiative or sign the petition.
+
+Please remove names, account identifiers, case numbers, payment details, sensitive information and other identifying details before sending documents. Keep your original records yourself. You may choose an email address that does not reveal your identity; the sending address and email metadata may nevertheless be visible to email service providers and recipients.
+
+Individual submissions are treated confidentially. FAUI will seek prior explicit written permission before publishing or forwarding individual evidence to external recipients, even in anonymized form, subject to applicable legal obligations.
